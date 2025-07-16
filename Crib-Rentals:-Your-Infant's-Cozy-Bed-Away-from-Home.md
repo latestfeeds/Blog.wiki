@@ -1,3 +1,6 @@
+
+![](https://www.babiesgetaway.com/public/img/orders/1169908634935293952.jpg)
+
 It is thrilling to travel with a baby, although it can sometimes get hectic when you have to carry heavy equipment. By renting a crib, one of the most significant headaches (the location where to place your baby to sleep safely) is eliminated. When you don't have to carry a bulky portable crib through the airports or fit it into your car, you arrive at your destination and know that there will be a clean, comfortable crib when your child needs it.
 
 **Why Crib Rentals Matter for Modern Families**
