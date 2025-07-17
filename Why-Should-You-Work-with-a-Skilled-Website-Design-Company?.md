@@ -1,4 +1,5 @@
 ![](https://rivercitymarketing.com/wp-content/uploads/2021/08/design-768x512.jpg)
+
 **What Is a Website Design Company?**
 
 A [website design company Fairfax](https://rivercitymarketing.com/services/website-design/?utm_source=Organic&utm_medium=Post&utm_campaign=Omefyi), is a team of professionals who create and design websites. They focus on:
@@ -20,7 +21,7 @@ Developers build the walls, plumbing, and wiring.
 
 A website design company typically handles both design and development, ensuring that everything works together seamlessly.
 
-**What Makes a Professional Website Design Firm the Best Choice for You? **
+**What Makes a Professional Website Design Firm the Best Choice for You?**
 
 Let's explore why hiring professionals is worthwhile.
 
