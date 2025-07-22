@@ -26,6 +26,7 @@ Whether it's a family reunion or a big music festival, it provides souvenirs to 
 
 Companies use them for staff uniforms or giveaways to build their brand identity
 .
+
 **Raising Funds or Awareness**
 
 Often raised during a charity event to spread the message and support the cause.
