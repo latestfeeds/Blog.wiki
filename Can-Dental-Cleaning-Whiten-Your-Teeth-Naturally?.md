@@ -1,4 +1,5 @@
 In this blog, we will explain how dental cleaning works, its benefits for your teeth, and how it differs from teeth whitening.
+
 ![](https://lakeridgesmiles.com/wp-content/uploads/2022/05/Right-Image-7.jpg)
 
 **Introduction**
