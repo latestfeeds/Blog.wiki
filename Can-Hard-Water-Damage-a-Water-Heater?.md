@@ -16,10 +16,14 @@ The damage does not happen in one day. It happens slowly as scale builds up insi
 
 Here are some ways hard water can damage the unit:
 
-****Less efficiency:** The scale covers the heating elements or the bottom of the tank, making it harder to heat water. This means the heater uses more energy.**
-****Lower hot water supply:** The buildup occupies space inside the tank, resulting in less hot water being available.**
-****System strain:** The heater may malfunction more quickly due to working harder.**
-****Leaks and cracks:** Over time, too much scale can damage the tank and cause leaks.**
+**Less efficiency:** The scale covers the heating elements or the bottom of the tank, making it harder to heat water. This means the heater uses more energy.
+
+**Lower hot water supply:** The buildup occupies space inside the tank, resulting in less hot water being available.**
+
+**System strain:** The heater may malfunction more quickly due to working harder.**
+
+**Leaks and cracks:** Over time, too much scale can damage the tank and cause leaks.**
+
 
 **Tank Water Heaters and Hard Water**
 
@@ -83,6 +87,7 @@ This makes your home more comfortable and saves you stress.
 **Tankless vs Tank Water Heater in Hard Water Areas**
 
 **Tank water heater:** More space for buildup, but easier to flush regularly.
+
 **Tankless water heater:** Less space for buildup, but requires regular descaling to avoid damage.
 
 In both cases, maintenance is key. With proper care, both types can last for many years, even in areas with hard water.
