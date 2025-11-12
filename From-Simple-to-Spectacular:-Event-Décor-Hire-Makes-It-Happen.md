@@ -81,6 +81,6 @@ It’s best to book at least 4–6 weeks in advance of your event to ensure avai
 
 Yes, professional décor teams manage delivery, setup, and post-event cleanup, so you don’t have to worry about logistics.
 
-6. Is event décor hire expensive?
+**6. Is event décor hire expensive?**
 
 It depends on your requirements, but many companies offer packages for all budgets. Hiring professionals often saves time and stress, making it a worthwhile investment.
