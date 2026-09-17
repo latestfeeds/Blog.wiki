@@ -1,6 +1,8 @@
 In this blog, we will discuss how professional roofers make sure that there is no roof damage in terms of money by doing regular inspections and maintenance.
 
 ![alt](https://kmroofingandcontracting.com/wp-content/uploads/2020/11/Right-Image-Suggested-Crop.jpg)
+
+
 A roof keeps one's house safe from the rain, the wind, the sun, and snow, among other weather conditions. While the roof is built to protect one's house from these elements, there is a chance for it to have some issues. Issues such as damaged shingles, improper flashing, and blocked drainage may not look like much. However, in the absence of prompt and proper handling of such minor problems, they may turn into bigger and more expensive problems. 
 [Roofing Companies Manassas VA](https://kmroofingandcontracting.com/services/roofing/?utm_source=Organic&utm_medium=Post&utm_campaign=Omefyi) will ensure that the roof is maintained and protected against any unforeseen damage in the future. Through regular inspection, repair, and installation of the roof, roofing companies will assist homeowners in maintaining their roofs.
 
