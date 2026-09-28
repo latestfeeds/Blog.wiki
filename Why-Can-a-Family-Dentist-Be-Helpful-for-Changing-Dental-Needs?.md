@@ -1,5 +1,6 @@
 In this blog, we will discuss how a Family Dentist can support changing dental needs with treatments such as Veneers and Invisalign.
-![alt]https://www.breezedentalfairfax.com/images/dental-services/invisalign-1.jpg(url)
+
+![alt](https://www.breezedentalfairfax.com/images/dental-services/invisalign-1.jpg)
 
 Our dental requirements change during our lifetime. While children require assistance to acquire proper brushing techniques, teenagers will become interested in aligning their teeth. As for adults, they will be seeking dental solutions that will improve their smile. The elderly can have some special requirements regarding gum diseases and missing teeth.
 
